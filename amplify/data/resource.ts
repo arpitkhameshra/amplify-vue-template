@@ -21,7 +21,6 @@ export const data = defineData({
   authorizationModes: {
     defaultAuthorizationMode: 'userPool',
     },
-  },
 });
 
 /*== STEP 2 ===============================================================
